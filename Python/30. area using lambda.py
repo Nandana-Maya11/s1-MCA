@@ -14,6 +14,3 @@ rectangle=rect_area(l,b)
 print("Area of rectangle:",rectangle)
 triangle=tri_area(bs,ht)
 print("Area of triangle:",triangle)
-
-
-
