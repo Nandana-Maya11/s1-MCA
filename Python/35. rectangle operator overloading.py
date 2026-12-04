@@ -23,7 +23,7 @@ r2 = Rectangle(l2, w2)
 print("Area of rect1:", r1.area())
 print("Area of rect2:", r2.area())
 
-if r1.area() > r2.area():
+if r1.area() < r2.area():
     print("\nRectangle 1 has a greater area")
 elif r1 < r2:
     print("\nRectangle 2 has a greater area")
