@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Map</title>
+</head>
+<body>
+
+    <h2>HTML Image Map</h2>
+    <p>Click on different areas of the image to view information.</p>
+    <img src="humanbody.jpg" alt="Human Body"
+         usemap="#mymap" width="550" height="500">
+    <map name="mymap">
+        <area shape="rect"
+      coords="216,267,308,323"
+      href="#"
+      alt="Intestines"
+      onclick="showInfo(`<b><u>Intestines</u></b><br>
+      <img src='intestine.jpg' alt='Intestines' width='200'>
+      <br>
+      The intestines are long, winding tube organs in the gastrointestinal (GI) tract that finish breaking down food, absorb nutrients and water, and eliminate waste. They are split into two main sections: the Small & Large Intestine.`); return false;">
+        <area shape="circle"
+              coords="270,49,35"
+              href="#"
+              alt="Brain"
+              onclick="showInfo(`<b><u>Brain</u></b><br>
+              <img src='brain.jpg' alt='Brain' width='200'>
+              <br>
+              The brain is a complex organ that serves as the central command center of the nervous system in humans and other vertebrates. It receives sensory input, processes information, directs motor control, and regulates vital life functions.`); return false;">
+        <area shape="poly"
+              coords="270,177,281,204,276,218,252,203,259,186"
+              href="#"
+              alt="Heart"
+              onclick="showInfo(`<b><u>Heart</u></b><br>
+              <img src='heart.jpg' alt='Heart' width='200'>
+              <br>
+              The heart is a fist-sized muscular organ located in the middle of the chest, slightly to the left, that pumps blood through the body's circulatory system.`); return false;">
+
+    </map>
+    <h3>Information</h3>
+    <p id="info">Click on an area of the image to display information here.</p>
+
+    <script>
+        function showInfo(message)
+        {
+            document.getElementById("info").innerHTML = message;
+        }
+    </script>
+
+</body>
+</html>
+
+
+

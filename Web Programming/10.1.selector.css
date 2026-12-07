@@ -1,0 +1,31 @@
+* {
+    font-family: Georgia, serif;
+}
+
+p {
+    background-color: lightblue;
+    color: darkblue;
+    padding: 15px;
+    margin: 10px;
+}
+
+#id-selector {
+    background-color: lightgreen;
+    color: darkgreen;
+}
+
+.class-selector {
+    background-color: lightyellow;
+    color: brown;
+}
+
+.group-selector {
+    background-color: lightpink;
+    color: darkred;
+}
+
+.universal-selector {
+    background-color: lavender;
+    color: purple;
+}
+
