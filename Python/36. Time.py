@@ -16,10 +16,16 @@ class Time:
         return Time(h,m,s)
     def display(self):
         print(self.__hour,":",self.__minute,":",self.__second)
-t1=Time(20,30,40)
-t2=Time(3,40,30)
+print("ENTER FIRST TIME")
+h1=int(input("Hour:"))
+m1=int(input("Minute:"))
+s1=int(input("Second:"))
+print("ENTER SECONND TIME")
+h2=int(input("Hour:"))
+m2=int(input("Minute:"))
+s2=int(input("Second:"))
+t1=Time(h1,m1,s1)
+t2=Time(h2,m2,s2)
 t3=t1+t2
 print("Sum of two times:")
 t3.display()
-            
-    
